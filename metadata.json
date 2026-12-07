@@ -1,0 +1,8 @@
+{
+  "name": "Luvday",
+  "description": "Create hilarious birthday captions and automatically edit photos to match the vibe using AI. Features automatic watermarking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
